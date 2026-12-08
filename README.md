@@ -1,19 +1,27 @@
-## Automação Massiva de Instalação e Configuração de Programas em Máquinas Windows Server
+## Bulk software install and configuration on Windows Server
 
-Este conjunto de scripts foi desenvolvido com o objetivo de automatizar, de forma massiva, a instalação e configuração de softwares utilizados pela empresa em ambientes Windows Server.
+> **Archived:** kept for reference, no longer maintained. File names are in Portuguese.
 
-### Compatibilidade e Conformidade
+A set of scripts written to automate, at scale, the installation and configuration of company software on Windows Server machines:
 
-- Scripts escritos em PowerShell 4.0.
-- Compatíveis com a maioria das versões do Windows, exceto Windows Server 2012 e Windows 7.
-- Estruturados seguindo boas práticas de automação.
+1. Download programs and install them automatically
+2. Import new Windows Firewall rules
+3. Shrink a volume and format NTFS automatically
+4. Extract WinRAR archives with automatic naming
+5. Call another script from PowerShell
+6. Import environment variables
+7. Bulk installer for EXE and MSI packages
 
-### Conversão Segura para Executáveis
+### Compatibility
 
-- Convertíveis em `.exe` sem alertas de vírus ou necessidade de certificados.
-- Ferramenta recomendada: [ps2exe](https://github.com/MScholtes/PS2EXE).
+- Written in PowerShell 4.0
+- Works on most Windows versions, except Windows Server 2012 and Windows 7
 
-### Flexibilidade e Escalabilidade
+### Executables
 
-- Execução individual ou unificada.
-- Adaptável a diferentes cenários de implantação em larga escala.
+- Can be converted to `.exe` with [ps2exe](https://github.com/MScholtes/PS2EXE)
+
+### Flexibility
+
+- Run each script on its own or all together
+- Adaptable to different large-scale deployment scenarios
